@@ -1,31 +1,17 @@
-# Personal Portfolio - Akram Maali
+# Personal Portfolio
 
-## About Me
-I am a Computer Science student at ECE Paris,
-interested in Artificial Intelligence,
-Web Development and Technology.
+## About
+This is my personal portfolio website.
 
-## Technologies Used
-- HTML5
-- CSS3
+I am Akram Maali, a first-year Artificial Intelligence student at ECE Paris.
+
+## Technologies
+- HTML
+- CSS
+- Bootstrap
 - JavaScript
-- Git & GitHub
 
-## Features
-- Responsive Design
-- Dark Mode
-- English / French Language Switcher
-- Hamburger Navigation Menu
-- Scroll Animations
-- Projects Showcase
-- Contact Information
-
-## Project Structure
-- index.html
-- style.css
-- script.js
-
-## Author
-Akram Maali
-
-GitHub: https://github.com/akrammaali15
+## Pages
+- Home
+- Projects
+- Contact
